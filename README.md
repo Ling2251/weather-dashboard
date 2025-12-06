@@ -1,70 +1,131 @@
-# Getting Started with Create React App
+# 🌤️ WeatherFlow Dashboard
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## 📋 Project Overview
 
-## Available Scripts
+**WeatherFlow Dashboard** is a responsive React web application that provides real-time weather information and forecasts using the National Weather Service (NWS) API. The application features a clean, focused dashboard interface that presents essential weather metrics in an easily digestible format.
 
-In the project directory, you can run:
+## ✨ Features
 
-### `npm start`
+### ✅ **Core Features (from Design Spec)**
+1. **Current Weather Display** 
+   - Real-time temperature, wind speed/direction, and conditions
+   - Interactive weather icons
+   - Clickable cards for detailed views
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+2. **7-Day Forecast**
+   - Daily weather predictions with temperatures
+   - Weather condition icons
+   - Wind information for each day
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+3. **Location Search & Geolocation**
+   - City name search with autocomplete suggestions
+   - "Use My Location" button for instant local weather
+   - Recent search history via Saved Cities
 
-### `npm test`
+4. **Weather Alerts & Notifications**
+   - Real-time severe weather alerts from NWS
+   - Red alert indicators with exclamation marks for urgent warnings
+   - Expandable alert cards with detailed information
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### 🎁 **Bonus Features**
+5. **Interactive Weather Map & Radar**
+   - Toggle between Map View and Radar View
+   - OpenStreetMap integration
+   - Location markers with weather popups
 
-### `npm run build`
+6. **Saved Cities Management**
+   - Save frequently accessed locations
+   - Quick switching between saved cities
+   - Local storage persistence
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+7. **Detailed Weather View**
+   - Hourly forecast breakdown
+   - Extended 7-day forecast with day/night cards
+   - Comprehensive weather details
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 🛠️ Technology Stack
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- **Frontend**: React 18, React Router DOM
+- **Mapping**: Leaflet, React-Leaflet
+- **APIs**: 
+  - National Weather Service (NWS) API - Primary weather data
+  - Nominatim OpenStreetMap API - Geocoding
+  - OpenStreetMap - Map tiles
+- **Styling**: CSS Modules, Flexbox, CSS Grid
+- **State Management**: React Hooks (useState, useEffect)
+- **Local Storage**: Custom hooks for data persistence
 
-### `npm run eject`
+## 📁 Project Structure
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```
+weather-dashboard/
+├── public/
+├── src/
+│   ├── components/
+│   │   ├── CurrentWeather/      # Current conditions display
+│   │   ├── Forecast/           # 7-day forecast component
+│   │   ├── SearchBar/          # Location search with autocomplete
+│   │   ├── WeatherAlerts/      # Weather warnings & notifications
+│   │   ├── WeatherMap/         # Interactive map & radar
+│   │   └── SavedCities/        # Saved locations management
+│   ├── containers/
+│   │   ├── WeatherDashboard/   # Main dashboard layout
+│   │   └── WeatherDetails/     # Detailed weather page
+│   ├── location/
+│   │   └── useLocalStorage.js  # Custom hook for local storage
+│   ├── App.js                  # Main app with routing
+│   └── index.js                # App entry point
+└── README.md
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## 📱 How to Use
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+1. **Search for a Location**
+   - Enter a city name in the search bar
+   - Use autocomplete suggestions for accuracy
+   - Click "Use My Location" for automatic detection
 
-## Learn More
+2. **View Current Weather**
+   - See temperature, conditions, and wind information
+   - Click the weather card for detailed hourly forecast
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+3. **Check 7-Day Forecast**
+   - Scroll through daily predictions
+   - View day/night temperatures and conditions
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+4. **Monitor Weather Alerts**
+   - Look for red alert badges with exclamation marks
+   - Click alerts to expand for detailed information
 
-### Code Splitting
+5. **Use Interactive Map**
+   - Toggle between Map View and Radar View
+   - Click location markers for weather popups
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+6. **Save Favorite Cities**
+   - Click "★ Save" on current weather cards
+   - Switch between saved cities using the tab
 
-### Analyzing the Bundle Size
+## 🔧 API Integration
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+The app integrates with multiple APIs:
 
-### Making a Progressive Web App
+- **NWS API**: Provides weather forecasts, alerts, and observations
+- **OpenStreetMap Nominatim**: Handles location geocoding
+- **OpenStreetMap Tiles**: Serves map imagery
+- **Iowa State University**: Radar imagery (US only)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## 📊 Design Principles
 
-### Advanced Configuration
+- **Mobile-First**: Fully responsive across all device sizes
+- **Clean Interface**: Minimalist design focusing on essential data
+- **Intuitive Navigation**: Clear tab structure and button hierarchy
+- **Visual Hierarchy**: Color-coded alerts and clear typography
+- **Performance**: Efficient API calls and local caching
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
 
-### Deployment
+## 🙏 Acknowledgments
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- National Weather Service for providing free weather data
+- OpenStreetMap contributors for map data
+- Iowa State University for radar imagery
+- React and Leaflet communities for excellent libraries

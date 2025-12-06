@@ -1,0 +1,193 @@
+/* WeatherMap.css */
+
+.weather-map {
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  background: white;
+}
+
+.map-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  background: linear-gradient(135deg, #4f6df5 0%, #3a56d5 100%);
+  color: white;
+}
+
+.map-header h3 {
+  margin: 0;
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.layer-controls {
+  display: flex;
+  gap: 10px;
+}
+
+.layer-btn {
+  padding: 8px 16px;
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 6px;
+  color: white;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.layer-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.layer-btn.active {
+  background: white;
+  color: #3a56d5;
+  font-weight: 600;
+}
+
+.map-container {
+  width: 100%;
+  padding: 0;
+}
+
+/* Make the map wider and adjust container */
+.wide-map {
+  width: 100% !important;
+  height: 400px !important;
+  border-radius: 0 !important;
+}
+
+/* Ensure leaflet container takes full width */
+.leaflet-container {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.map-legend {
+  padding: 16px 20px;
+  background: #f8f9fa;
+  border-top: 1px solid #e9ecef;
+}
+
+.layer-info strong {
+  display: block;
+  margin-bottom: 8px;
+  color: #333;
+  font-size: 1.1rem;
+}
+
+.layer-info p {
+  margin: 0 0 12px 0;
+  color: #666;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.legend-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 12px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.color-swatch {
+  width: 20px;
+  height: 20px;
+  border-radius: 4px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.color-swatch.light {
+  background: linear-gradient(135deg, #a8e6cf 0%, #8cd9b3 100%);
+}
+
+.color-swatch.moderate {
+  background: linear-gradient(135deg, #4d96ff 0%, #357ae8 100%);
+}
+
+.color-swatch.heavy {
+  background: linear-gradient(135deg, #ff6b6b 0%, #ee5a52 100%);
+}
+
+.map-footer {
+  padding: 12px 20px;
+  background: #f1f3f5;
+  border-top: 1px solid #e9ecef;
+  text-align: center;
+}
+
+.map-footer small {
+  color: #6c757d;
+  font-size: 0.85rem;
+}
+
+.map-error {
+  padding: 40px 20px;
+  text-align: center;
+  background: #f8f9fa;
+  border-radius: 8px;
+  color: #6c757d;
+}
+
+.map-popup {
+  font-size: 0.9rem;
+}
+
+.map-popup strong {
+  color: #3a56d5;
+  font-size: 1rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .weather-map {
+    border-radius: 8px;
+  }
+  
+  .map-header {
+    flex-direction: column;
+    gap: 12px;
+    padding: 14px 16px;
+  }
+  
+  .map-header h3 {
+    font-size: 1.2rem;
+    text-align: center;
+  }
+  
+  .wide-map {
+    height: 350px;
+  }
+  
+  .legend-items {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+}
+
+  
+  .map-header h3 {
+    font-size: 1.5em;
+  }
+  
+  .layer-controls {
+    gap: 8px;
+  }
+  
+  .map-container {
+    height: 250px;
+  }

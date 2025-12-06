@@ -1,0 +1,166 @@
+.saved-cities {
+  padding: 20px;
+  min-height: 400px;
+}
+
+.saved-cities-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #f8f9fa;
+}
+
+.saved-cities-header h3 {
+  color: #2c3e50;
+  margin: 0;
+  font-size: 1.2em;
+  font-weight: 600;
+}
+
+.add-current-btn {
+  padding: 8px 12px;
+  background-color: #27ae60;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.8em;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.add-current-btn:hover {
+  background-color: #219a52;
+}
+
+.add-current-btn.primary {
+  padding: 10px 16px;
+  font-size: 0.9em;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 40px 20px;
+  color: #6c757d;
+}
+
+.empty-state p {
+  margin: 0 0 15px 0;
+}
+
+.hint {
+  font-size: 0.8em;
+  margin-top: 20px !important;
+  color: #adb5bd;
+}
+
+.cities-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.city-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 15px;
+  background: #f8f9fa;
+  border: 1px solid #e9ecef;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.city-item:hover {
+  background: #e9ecef;
+  border-color: #3498db;
+  transform: translateY(-1px);
+}
+
+.city-item.active {
+  background: #e3f2fd;
+  border-color: #3498db;
+}
+
+.city-info {
+  flex: 1;
+}
+
+.city-name {
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 4px;
+  font-size: 0.95em;
+  line-height: 1.3;
+}
+
+.city-coords {
+  font-size: 0.75em;
+  color: #6c757d;
+  margin-bottom: 4px;
+  font-family: 'Courier New', monospace;
+}
+
+.city-added {
+  font-size: 0.7em;
+  color: #adb5bd;
+}
+
+.remove-btn {
+  background: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s ease;
+  flex-shrink: 0;
+  margin-left: 10px;
+}
+
+.remove-btn:hover {
+  background: #c0392b;
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+  .saved-cities {
+    padding: 15px;
+  }
+  
+  .saved-cities-header {
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+  }
+  
+  .add-current-btn {
+    align-self: stretch;
+  }
+  
+  .city-item {
+    padding: 12px;
+  }
+  
+  .city-name {
+    font-size: 0.9em;
+  }
+  
+  .city-coords {
+    font-size: 0.7em;
+  }
+  
+  .city-added {
+    font-size: 0.65em;
+  }
+}

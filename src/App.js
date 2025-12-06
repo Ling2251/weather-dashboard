@@ -1,24 +1,25 @@
-import logo from './logo.svg';
+import React from 'react';
+import { HashRouter as Router, Routes, Route } from 'react-router-dom';
 import './App.css';
+import WeatherDashboard from './containers/WeatherDashboard/WeatherDashboard';
+import WeatherDetails from './containers/WeatherDetails/WeatherDetails';
 
 function App() {
+  // Debug localStorage on app start
+  React.useEffect(() => {
+    const savedCities = localStorage.getItem('savedCities');
+    console.log('App mounted - savedCities in localStorage:', savedCities);
+  }, []);
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <Router>
+      <div className="App">
+        <Routes>
+          <Route path="/" element={<WeatherDashboard />} />
+          <Route path="/details" element={<WeatherDetails />} />
+        </Routes>
+      </div>
+    </Router>
   );
 }
 
