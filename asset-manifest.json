@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/weather-dashboard/static/css/main.ff8011c3.css",
+    "main.js": "/weather-dashboard/static/js/main.d5d98f91.js",
+    "index.html": "/weather-dashboard/index.html",
+    "main.ff8011c3.css.map": "/weather-dashboard/static/css/main.ff8011c3.css.map",
+    "main.d5d98f91.js.map": "/weather-dashboard/static/js/main.d5d98f91.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ff8011c3.css",
+    "static/js/main.d5d98f91.js"
+  ]
+}
